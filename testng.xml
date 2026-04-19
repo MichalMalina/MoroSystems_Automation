@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "http://testng.org/testng-1.0.dtd">
+<suite name="MoroSystems Test Suite" verbose="2" parallel="false">
+
+    <!-- GUI Tests -->
+    <test name="MoroSystems GUI Tests" preserve-order="true">
+        <classes>
+            <class name="tests.MoroSystemsGuiTests">
+                <methods>
+                    <include name="testCompleteJobSearchWorkflow"/>
+                    <include name="testVerifyKarieraPageStructure"/>
+                </methods>
+            </class>
+        </classes>
+    </test>
+
+    <!-- API Tests -->
+    <test name="MoroSystems API Tests" preserve-order="true">
+        <classes>
+            <class name="tests.MoroSystemsApiTests">
+                <methods>
+                    <include name="testGetUserList"/>
+                    <include name="testCreateNewUser"/>
+                    <include name="testUpdateUserInformation"/>
+                    <include name="testDeleteUser"/>
+                    <include name="testVerifyUserDeleted"/>
+                    <include name="testResponseContentType"/>
+                </methods>
+            </class>
+        </classes>
+    </test>
+
+</suite>
+
